@@ -1,9 +1,9 @@
 public class dore{
     String name;
     int rate;
-    dore(String Dname,int Drate){
-        name = Dname;
-        rate = Drate;
+    dore(String name,int rate){
+        this.name = name;
+        this.rate = rate;
     }
     public void anime(){
         System.out.println(name+" "+"character");
