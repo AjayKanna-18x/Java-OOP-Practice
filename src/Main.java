@@ -10,6 +10,7 @@ public class Main{
         b1.get(10.5,20.34);
         b2.get(15.24,30.54);
         System.out.println(b1.area(b1.len,b1.wid));
+        System.out.println(b2.area(b2.len,b2.wid));
 
 
     }
