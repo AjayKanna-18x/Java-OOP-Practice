@@ -18,13 +18,13 @@ public class car {
         return year;
     }
 
-    public String setmake(){
+    public void setmake(){
         this.make = make;
     }
-    public String setmodel(){
+    public void setmodel(){
         this.model = model;
     }
-    public int setyear(){
+    public void setyear(){
         this.year = year;
     }
 
