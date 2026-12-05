@@ -8,5 +8,9 @@ public class car {
         this.model = model;
         this.year = year;
     }
+    public String getMake(){
+        return make;
+    }
+
 
 }
