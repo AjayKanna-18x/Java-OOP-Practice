@@ -1,6 +1,5 @@
-import Polymorshism.vehicle;
+package Polymorshism;
 
-import java.util.*;
 public class Main{
     public static void main(String[] args){
 //        dore Dor = new dore("doramon",100);
@@ -14,7 +13,12 @@ public class Main{
 //        System.out.println(b1.area(b1.len,b1.wid));
 //        System.out.println(b2.area(b2.len,b2.wid));
 
-        vehicle v = new vehicle();
+        vehicle v;
+        v = new car();
         v.start("BMW");
+        v = new bike();
+        v.start("Ronin");
+        v = new flight();
+        v.start("XMA7");
     }
 }

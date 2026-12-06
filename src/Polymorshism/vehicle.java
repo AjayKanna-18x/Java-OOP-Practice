@@ -5,7 +5,7 @@ public class vehicle {
 //    int speed = 30;
 //    int time = 9;
 //    int model = 2020;
-    void start(String name){
+    public void start(String name){
         System.out.println(name+" Starting");
     }
 //    public void start(String name,int speed,int model){
